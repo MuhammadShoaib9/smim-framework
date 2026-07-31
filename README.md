@@ -2,9 +2,7 @@
 
 This repository contains the implementation accompanying the manuscript:
 
-> M. S. Khan, J. I. Kim, "A Semantic Meta-Model for Knowledge Graph–Driven Bidirectional Interoperability Between IFC-Based BIM and Immersive Environments," *Automation in Construction* (under review).
-
-The code is organized to mirror the five-stage pipeline formally specified in Section 4 (Method) of the paper. Each folder corresponds to one stage and its associated algorithm(s).
+The code is organized to mirror the five-stage pipeline formally specified in Section 4 (Method) of the paper (Currently under review). Each folder corresponds to one stage and its associated algorithm(s).
 
 ## Repository structure
 
@@ -36,7 +34,11 @@ The code is organized to mirror the five-stage pipeline formally specified in Se
 
 ## Note on Stage 1
 
-Stage 1 (IFC → Knowledge Graph construction via the IFC-Graph method, Section 4.1, Table 2) is implemented in a separate script (`extract_ifc_graph.py` in our internal pipeline) that is not yet included in this repository. **This will be added before the camera-ready / final submission.** If you are reviewing this repository ahead of that update, please note the Stage 1 conversion logic is fully specified in Algorithm-equivalent form in Section 4.1 and Table 2 of the manuscript.
+Stage 1 (IFC → Knowledge Graph construction) implements the **IFC-Graph method** of Zhu et al. ("*IFC-Graph for facilitating building information access and query*," *Automation in Construction*, 2023), following the entity classification and node/edge/property mapping rules. 
+
+This repository does not redistribute Zhu et al.'s original implementation. Users wishing to reproduce Stage 1 should either:
+1. Implement the mapping directly from the formal specification in Section 4.1 / Table 2 of this paper (entity classification into resource, bridging, and full entities; literal attributes → node properties; entity references → directed typed edges), or
+2. Refer to the original IFC-Graph publication, titled (IFC-Graph for facilitating building information access and query) for the authors' own implementation and licensing terms.
 
 ## Requirements
 
@@ -47,8 +49,6 @@ Stage 1 (IFC → Knowledge Graph construction via the IFC-Graph method, Section 
 ## Benchmark models
 
 Evaluation was performed on two open benchmark IFC models from the KIT/IAI dataset:
-- Model A — FZK House (113 elements)
-- Model B — KIT Office Building (1,101 elements, 5 storeys)
 
 Source: [KIT IFC Examples](https://www.ifcwiki.org/index.php?title=KIT_IFC_Examples)
 
