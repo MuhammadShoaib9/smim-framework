@@ -1,0 +1,33 @@
+# Unity
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+UserSettings/
+*.csproj
+*.sln
+*.suo
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# IFC / large model outputs (track models separately, e.g. via Git LFS or a data/ release asset)
+*.ifc
+*.obj
+*.mtl
+*.json.bak
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Credentials — never commit real connection strings
+**/secrets.py
+**/.env
